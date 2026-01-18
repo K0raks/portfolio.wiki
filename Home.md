@@ -114,9 +114,8 @@
  <img width="260" alt="exmapleApp7_screen_4" src="https://github.com/user-attachments/assets/470168b7-3e57-4374-81ed-cfb8d5550716" />
  <img width="260" alt="exmapleApp7_screen_5" src="https://github.com/user-attachments/assets/e47a19a6-1d58-4999-8458-ce5654916b22" />
 </p>
-
-<img width="280" alt="exmapleApp7_screen_6" src="https://github.com/user-attachments/assets/78a8fc7b-944f-47ec-b11d-156721d85913" />
-<img width="280" alt="exmapleApp7_screen_7" src="https://github.com/user-attachments/assets/b439d0cf-3914-4a36-a04c-cd17294bf552" />
+<img height="380" alt="exmapleApp7_screen_6" src="https://github.com/user-attachments/assets/78a8fc7b-944f-47ec-b11d-156721d85913" />
+<img height="380" alt="exmapleApp7_screen_7" src="https://github.com/user-attachments/assets/b439d0cf-3914-4a36-a04c-cd17294bf552" />
 
 ## App #8
 <p>
