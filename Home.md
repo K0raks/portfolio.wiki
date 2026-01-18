@@ -96,11 +96,49 @@
 
 ## App #6
 <p>
- <img width="200" alt="exmapleApp6_screen_1" src="https://github.com/user-attachments/assets/3eec55d1-af0c-460c-a2c5-2c98210a35e0" />
- <img width="200" alt="exmapleApp6_screen_2" src="https://github.com/user-attachments/assets/8b2f878e-893c-4aa8-9037-76a49e342ceb" />
+ <img width="260" alt="exmapleApp6_screen_1" src="https://github.com/user-attachments/assets/3eec55d1-af0c-460c-a2c5-2c98210a35e0" />
+ <img width="260" alt="exmapleApp6_screen_2" src="https://github.com/user-attachments/assets/8b2f878e-893c-4aa8-9037-76a49e342ceb" />
 </p>
 <p>
- <img width="200" alt="exmapleApp6_screen_3" src="https://github.com/user-attachments/assets/d9713f8e-f4df-4027-8d55-3b5176d7c1bf" />
- <img width="200" alt="exmapleApp6_screen_4" src="https://github.com/user-attachments/assets/c28e90f3-21bc-4eda-ba53-957703adcd1e" />
- <img width="200" alt="exmapleApp6_screen_5" src="https://github.com/user-attachments/assets/f23b8373-6b66-4749-8a4e-01dfc970a2b6" />
+ <img width="260" alt="exmapleApp6_screen_3" src="https://github.com/user-attachments/assets/d9713f8e-f4df-4027-8d55-3b5176d7c1bf" />
+ <img width="260" alt="exmapleApp6_screen_4" src="https://github.com/user-attachments/assets/c28e90f3-21bc-4eda-ba53-957703adcd1e" />
+</p>
+
+## App #7
+<p>
+ <img width="260" alt="exmapleApp7_screen_1" src="https://github.com/user-attachments/assets/ddeebae8-0e32-4369-b00a-9e938c147d83" />
+ <img width="260" alt="exmapleApp7_screen_2" src="https://github.com/user-attachments/assets/fac4db54-91df-4ba2-b094-6aaeecff4074" />
+ <img width="260" alt="exmapleApp7_screen_3" src="https://github.com/user-attachments/assets/be30ad4b-c3df-4900-99da-83de03b8f814" />
+</p>
+<p>
+ <img width="260" alt="exmapleApp7_screen_4" src="https://github.com/user-attachments/assets/470168b7-3e57-4374-81ed-cfb8d5550716" />
+ <img width="260" alt="exmapleApp7_screen_5" src="https://github.com/user-attachments/assets/e47a19a6-1d58-4999-8458-ce5654916b22" />
+</p>
+
+<img width="280" alt="exmapleApp7_screen_6" src="https://github.com/user-attachments/assets/78a8fc7b-944f-47ec-b11d-156721d85913" />
+<img width="280" alt="exmapleApp7_screen_7" src="https://github.com/user-attachments/assets/b439d0cf-3914-4a36-a04c-cd17294bf552" />
+
+## App #8
+<p>
+
+</p>
+
+## App #9
+<p>
+
+</p>
+
+## App #10
+<p>
+
+</p>
+
+## App #11
+<p>
+
+</p>
+
+## App #12
+<p>
+
 </p>
