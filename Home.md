@@ -119,7 +119,19 @@
 
 ## App #8
 <p>
-
+ <img width="260" alt="exmapleApp8_screen_1" src="https://github.com/user-attachments/assets/22cecd97-1dde-4db4-8224-4f021b778083" />
+ <img width="260" alt="exmapleApp8_screen_2" src="https://github.com/user-attachments/assets/8835e8e0-21e4-4960-9556-2bdc222d19c5" />
+ <img width="260" alt="exmapleApp8_screen_3" src="https://github.com/user-attachments/assets/af2191fc-a83f-409e-bcef-6be7c22b7cd4" />
+</p>
+<p>
+ <img width="260" alt="exmapleApp8_screen_4" src="https://github.com/user-attachments/assets/9a999290-e2ce-43e5-a4bd-e5742797aae9" />
+ <img width="260" alt="exmapleApp8_screen_5" src="https://github.com/user-attachments/assets/177c4075-6b85-4846-8382-ee0bd5dd0087" />
+ <img width="260" alt="exmapleApp8_screen_6" src="https://github.com/user-attachments/assets/d4a641da-77ae-4615-b9ef-95eb8828decd" />
+</p>
+<p>
+ <img width="260" alt="exmapleApp8_screen_7" src="https://github.com/user-attachments/assets/65fb198e-ff1c-4873-ace5-0b48310c57a0" />
+ <img width="260" alt="exampleApp8_screen_8" src="https://github.com/user-attachments/assets/e0d01181-3337-4cf2-be87-f45001138ee9" />
+ <img width="260" alt="exmapleApp8_screen_9" src="https://github.com/user-attachments/assets/ed2e9751-288a-4320-982d-e676e2fd73ff" />
 </p>
 
 ## App #9
