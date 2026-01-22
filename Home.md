@@ -24,14 +24,42 @@
 
 ## App #3
 <p>
- <img width="260" alt="exmapleApp3_screen_1" src="https://github.com/user-attachments/assets/bfe1ceb0-07d0-43fb-b6ab-7083621bb590" />
- <img width="260" alt="exmapleApp3_screen_2" src="https://github.com/user-attachments/assets/ed7309c6-ce32-4978-b533-850b4318026a" />
- <img width="260" alt="exmapleApp3_screen_3" src="https://github.com/user-attachments/assets/40e4bf6c-4d39-4f4a-9e5a-811fde6c41f7" />
+ <img width="260" alt="exmapleApp3_screen_1" src="https://github.com/user-attachments/assets/b409edf4-3b7a-4de7-b1e5-6f1bb6eea572" />
+ <img width="260" alt="exmapleApp3_screen_2" src="https://github.com/user-attachments/assets/6ecc2338-4007-47ad-8ad7-f17d7517362e" />
+ <img width="260" alt="exmapleApp3_screen_3" src="https://github.com/user-attachments/assets/39d450a7-1ba9-4e58-8908-d08b7dcbaaf6" />
+</p>
+<p> 
+ <img width="260" alt="exmapleApp3_screen_4" src="https://github.com/user-attachments/assets/9405f551-e778-4c27-b1cf-5e37eb31c7cc" />
+ <img width="260" alt="exmapleApp3_screen_5" src="https://github.com/user-attachments/assets/c3bfc1c8-5572-4919-849d-54eaf3e35b3e" />
+ <img width="260" alt="exmapleApp3_screen_6" src="https://github.com/user-attachments/assets/ead2f709-1003-4449-a7d3-2f716f9675dd" />
+</p>
+<p> 
+ <img width="260" alt="exmapleApp3_screen_7" src="https://github.com/user-attachments/assets/a4dcd46d-c8ce-427e-b560-c3645f41f55a" />
+ <img width="260" alt="exmapleApp3_screen_8" src="https://github.com/user-attachments/assets/7d9d26ca-55ff-4826-9098-72dba7bbf1cd" />
 </p>
 <p>
- <img width="260" alt="exmapleApp3_screen_5" src="https://github.com/user-attachments/assets/c886da52-668c-4708-acda-cde6d64d17b6" />
- <img width="260" alt="exmapleApp3_screen_4" src="https://github.com/user-attachments/assets/e6ba5c5c-98c6-4170-a625-6958b5c0f19b" />
- <img width="260" alt="exmapleApp3_screen_6" src="https://github.com/user-attachments/assets/53361b85-d56c-467b-894f-a71dbb72cec6" />
+ <img width="260" alt="exmapleApp3_screen_9" src="https://github.com/user-attachments/assets/05c0e677-2bc4-4ca0-aefd-146337c314b3" />
+ <img width="260" alt="exmapleApp3_screen_10" src="https://github.com/user-attachments/assets/320c309c-09e9-42b5-af29-4a35193d7b6a" />
+</p>
+<p>
+ <img width="260" alt="exmapleApp3_screen_11" src="https://github.com/user-attachments/assets/f1ee692a-2c76-44f8-ad47-11f3c08f7be7" />
+ <img width="260" alt="exmapleApp3_screen_12" src="https://github.com/user-attachments/assets/755dc64a-a511-4a43-a879-0ae07e94a2fc" />
+ <img width="260" alt="exmapleApp3_screen_13" src="https://github.com/user-attachments/assets/cce3231c-0837-4692-be6b-130484d418ac" />
+</p>
+
+### Plus Market
+<p>
+ <img width="200" alt="exmapleApp3_market1" src="https://github.com/user-attachments/assets/c84454ff-9af1-4388-b4e1-0d34245dce2f" />
+ <img width="200" alt="exmapleApp3_market2" src="https://github.com/user-attachments/assets/68cac101-4110-496a-96f8-d5c189cbd6a2" />
+ <img width="200" alt="exmapleApp3_market3" src="https://github.com/user-attachments/assets/4502ae6a-875f-4d44-a75f-139155233a3d" />
+ <img width="200" alt="exmapleApp3_market4" src="https://github.com/user-attachments/assets/09a54aa2-7487-45de-831e-f419050acd27" />
+</p>
+<img width="200" alt="exmapleApp3_icon" src="https://github.com/user-attachments/assets/a7fbb1cf-26ef-44ef-94b1-363c55b09c48" />
+<p>
+ <img width="200" alt="exmapleApp3_dpmarket1" src="https://github.com/user-attachments/assets/f18e00a5-222e-4baf-8554-9dc742680139" />
+ <img width="200" alt="exmapleApp3_dpmarket1" src="https://github.com/user-attachments/assets/18f50672-8504-437d-bac3-1522c2badaca" />
+ <img width="200" alt="exmapleApp3_dpmarket1" src="https://github.com/user-attachments/assets/e829af0b-b187-4e66-a3ac-324eec40a269" />
+ <img width="200" alt="exmapleApp3_dpmarket1" src="https://github.com/user-attachments/assets/3dbc28ed-f4f1-49de-8d93-1473fc4f07cd" />
 </p>
 
 ## App #4
@@ -119,24 +147,31 @@
 
 ## App #8
 <p>
- <img width="260" alt="exmapleApp8_screen_1" src="https://github.com/user-attachments/assets/22cecd97-1dde-4db4-8224-4f021b778083" />
- <img width="260" alt="exmapleApp8_screen_2" src="https://github.com/user-attachments/assets/8835e8e0-21e4-4960-9556-2bdc222d19c5" />
- <img width="260" alt="exmapleApp8_screen_3" src="https://github.com/user-attachments/assets/af2191fc-a83f-409e-bcef-6be7c22b7cd4" />
+ <img width="260" alt="exmapleApp8_screen_1" src="https://github.com/user-attachments/assets/bfe1ceb0-07d0-43fb-b6ab-7083621bb590" />
+ <img width="260" alt="exmapleApp8_screen_2" src="https://github.com/user-attachments/assets/ed7309c6-ce32-4978-b533-850b4318026a" />
+ <img width="260" alt="exmapleApp8_screen_3" src="https://github.com/user-attachments/assets/40e4bf6c-4d39-4f4a-9e5a-811fde6c41f7" />
 </p>
 <p>
- <img width="260" alt="exmapleApp8_screen_4" src="https://github.com/user-attachments/assets/9a999290-e2ce-43e5-a4bd-e5742797aae9" />
- <img width="260" alt="exmapleApp8_screen_5" src="https://github.com/user-attachments/assets/177c4075-6b85-4846-8382-ee0bd5dd0087" />
- <img width="260" alt="exmapleApp8_screen_6" src="https://github.com/user-attachments/assets/d4a641da-77ae-4615-b9ef-95eb8828decd" />
-</p>
-<p>
- <img width="260" alt="exmapleApp8_screen_7" src="https://github.com/user-attachments/assets/65fb198e-ff1c-4873-ace5-0b48310c57a0" />
- <img width="260" alt="exampleApp8_screen_8" src="https://github.com/user-attachments/assets/e0d01181-3337-4cf2-be87-f45001138ee9" />
- <img width="260" alt="exmapleApp8_screen_9" src="https://github.com/user-attachments/assets/ed2e9751-288a-4320-982d-e676e2fd73ff" />
+ <img width="260" alt="exmapleApp8_screen_5" src="https://github.com/user-attachments/assets/c886da52-668c-4708-acda-cde6d64d17b6" />
+ <img width="260" alt="exmapleApp8_screen_4" src="https://github.com/user-attachments/assets/e6ba5c5c-98c6-4170-a625-6958b5c0f19b" />
+ <img width="260" alt="exmapleApp8_screen_6" src="https://github.com/user-attachments/assets/53361b85-d56c-467b-894f-a71dbb72cec6" />
 </p>
 
 ## App #9
 <p>
-
+ <img width="260" alt="exmapleApp9_screen_1" src="https://github.com/user-attachments/assets/22cecd97-1dde-4db4-8224-4f021b778083" />
+ <img width="260" alt="exmapleApp9_screen_2" src="https://github.com/user-attachments/assets/8835e8e0-21e4-4960-9556-2bdc222d19c5" />
+ <img width="260" alt="exmapleApp9_screen_3" src="https://github.com/user-attachments/assets/af2191fc-a83f-409e-bcef-6be7c22b7cd4" />
+</p>
+<p>
+ <img width="260" alt="exmapleApp9_screen_4" src="https://github.com/user-attachments/assets/9a999290-e2ce-43e5-a4bd-e5742797aae9" />
+ <img width="260" alt="exmapleApp9_screen_5" src="https://github.com/user-attachments/assets/177c4075-6b85-4846-8382-ee0bd5dd0087" />
+ <img width="260" alt="exmapleApp9_screen_6" src="https://github.com/user-attachments/assets/d4a641da-77ae-4615-b9ef-95eb8828decd" />
+</p>
+<p>
+ <img width="260" alt="exmapleApp9_screen_7" src="https://github.com/user-attachments/assets/65fb198e-ff1c-4873-ace5-0b48310c57a0" />
+ <img width="260" alt="exampleApp9_screen_8" src="https://github.com/user-attachments/assets/e0d01181-3337-4cf2-be87-f45001138ee9" />
+ <img width="260" alt="exmapleApp9_screen_9" src="https://github.com/user-attachments/assets/ed2e9751-288a-4320-982d-e676e2fd73ff" />
 </p>
 
 ## App #10
